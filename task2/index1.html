@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let ip = "2001:db8:3333:4444:5555:6666:7777:8888";
+
+      let regExp = /(?:[0-9a-f]{1,4}:?){8}/gi;
+
+      console.log(ip.match(regExp));
+    </script>
+  </body>
+</html>

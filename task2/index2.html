@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let specialNames = "Os100 Os0 Os1000 Osa1000 Os1000 Os100m";
+
+      let re = /\bOs\d*0\b/gi;
+
+      console.log(specialNames.match(re));
+
+    </script>
+  </body>
+</html>

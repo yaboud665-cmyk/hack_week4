@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let numsOne = [1, 2, 3];
+      let numsTwo = [4, 5, 6];
+
+      let allarray = [...numsOne , ...numsTwo];
+      console.log(allarray);
+
+      let allarray1 = numsOne.concat(numsTwo);
+      console.log(allarray1);
+
+      let allarray2 = [...numsOne];
+      allarray2.push(...numsTwo);
+      console.log(allarray2);
+      // Needed Output
+    //   [1, 2, 3, 4, 5, 6];
+    </script>
+  </body>
+</html>

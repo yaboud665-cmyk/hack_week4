@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "author": "Elzero",
+    "category": "HTML",
+    "title": "HTML Basics",
+    "content": "HTML Article Content One"
+  },
+  {
+    "id": 2,
+    "author": "Elzero",
+    "category": "CSS",
+    "title": "CSS Flexbox",
+    "content": "CSS Article Content Two"
+  },
+  {
+    "id": 3,
+    "author": "Elzero",
+    "category": "JavaScript",
+    "title": "JS Promises",
+    "content": "JavaScript Article Content Three"
+  },
+  {
+    "id": 4,
+    "author": "Elzero",
+    "category": "Python",
+    "title": "Python OOP",
+    "content": "Python Article Content Four"
+  },
+  {
+    "id": 5,
+    "author": "Elzero",
+    "category": "PHP",
+    "title": "PHP Fundamentals",
+    "content": "PHP Article Content Five"
+  }
+]

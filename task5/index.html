@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div id="data"></div>
+    <script>
+      let req = new XMLHttpRequest();
+
+      req.onreadystatechange = function () {
+        if (this.readyState === 4 && this.status === 200) {
+          console.log(this.responseText);
+          console.log("Data Loaded");
+        }
+      };
+
+      req.open("GET", "article.json");
+      req.send();
+
+      /* ------------------------------------------------------------------------------------------------*/
+
+
+      req.onreadystatechange = function () {
+        if (this.readyState === 4 && this.status === 200) {
+          let mainData = JSON.parse(this.responseText);
+
+          for (let i = 0; i < mainData.length; i++) {
+            mainData[i].category = "All";
+          }
+
+          console.log(mainData);
+
+          let updatedData = JSON.stringify(mainData);
+
+          console.log(updatedData);
+        }
+      };
+
+      req.open("GET", "article.json"); 
+      req.send();
+
+
+
+
+
+    /*--------------------------------------------------------------------------------*/  
+    
+    
+    req.onreadystatechange = function () {
+  if (this.readyState === 4 && this.status === 200) {
+    let mainData = JSON.parse(this.responseText);
+    let dataContainer = document.getElementById("data");
+
+    // Loop على جميع المقالات وإنشاء العناصر داخل الـ DOM
+    for (let i = 0; i < mainData.length; i++) {
+      let mainDiv = document.createElement("div");
+
+      let title = document.createElement("h2");
+      title.textContent = mainData[i].title;
+
+      let body = document.createElement("p");
+      body.textContent = mainData[i].content; // أو mainData[i].body حسب اسم الخاصية في الملف لديك
+
+      let author = document.createElement("p");
+      author.textContent = `Author: ${mainData[i].author}`;
+
+      let category = document.createElement("p");
+      category.textContent = `Category: ${mainData[i].category}`;
+
+      // تجميع العناصر داخل الـ mainDiv
+      mainDiv.appendChild(title);
+      mainDiv.appendChild(body);
+      mainDiv.appendChild(author);
+      mainDiv.appendChild(category);
+
+      // إضافة الـ mainDiv إلى حاوية الصفحة الرئسية
+      dataContainer.appendChild(mainDiv);
+    }
+  }
+};
+
+req.open("GET", "article.json"); // أو articles.json حسب اسم الملف لديك
+req.send();
+    </script>
+  </body>
+</html>

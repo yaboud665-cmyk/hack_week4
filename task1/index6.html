@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let chars = [10, 15, 6, "A", "B", "C", "D", "E"];
+
+
+      chars.sort((a, b) => (typeof a === "number" ? -1 : 1));
+
+
+      let numbersCount = chars.findIndex((el) => typeof el === "string");
+
+      chars.copyWithin(0, numbersCount, numbersCount * 2);
+
+      console.log(chars);
+
+
+    //   from chat gpt i did not understand the idea
+
+
+    </script>
+  </body>
+</html>

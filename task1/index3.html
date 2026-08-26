@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+              let myInfo = {
+        username: "Osama",
+        role: "Admin",
+        country: "Egypt",
+      };
+
+      let mymap = new Map(Object.entries(myInfo));
+
+      console.log(mymap);
+      console.log(mymap.size);
+      console.log(mymap.has("role"));
+      // Needed Output
+    //   Map(3) {'username' => 'Osama', 'role' => 'Admin', 'country' => 'Egypt'}
+    //   3
+    //   true
+    </script>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+
+      const myBirthDate = new Date(2006, 4, 1);
+      const dateNow = new Date();
+
+      const diffInMs = dateNow - myBirthDate;
+
+      const seconds = Math.floor(diffInMs / 1000);
+      const minutes = Math.floor(seconds / 60);
+      const hours = Math.floor(minutes / 60);
+      const days = Math.floor(hours / 24);
+      const months = Math.floor(days / 30.4375); 
+      const years = Math.floor(days / 365.25); 
+
+      console.log(`${seconds} Seconds`);
+      console.log(`${minutes} Minutes`);
+      console.log(`${hours} Hours`);
+      console.log(`${days} Days`);
+      console.log(`${months} Months`);
+      console.log(`${years} Years`);
+    </script>
+  </body>
+</html>

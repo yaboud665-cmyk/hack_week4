@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // frist one
+      let date1 = new Date(2006, 3, 1);
+
+      // second one
+      let date2 = new Date(Date.parse("2006-04-01T00:00:00"));
+
+      // third one
+      let date3 = new Date();
+      date3.setFullYear(2006, 3, 1);
+      date3.setHours(0, 0, 0, 0);
+
+      console.log(date1);
+      console.log(date2);
+      console.log(date3);
+    </script>
+  </body>
+</html>

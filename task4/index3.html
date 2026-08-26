@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let date = new Date();
+
+      date.setDate(0);
+
+      console.log(date);
+
+      const months = [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December",
+      ];
+
+      let previousMonthName = months[date.getMonth()];
+      let lastDay = date.getDate();
+
+      console.log(
+        `"Previous Month Is ${previousMonthName} And Last Day Is ${lastDay}"`,
+      );
+    </script>
+  </body>
+</html>

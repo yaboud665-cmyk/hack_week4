@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      class Car {
+        constructor(name, model, price) {
+          this.n = name;
+          this.m = model;
+          this.p = price;
+        }
+        run(){
+        console.log("car is runing Now");
+        
+      }
+
+      stop(){
+        console.log("car is stopped");
+      }
+
+      getdetails(){
+        return `Name Is ${this.n} And Model Is ${this.m} And Price Is ${this.p}`;
+        
+      }
+      }
+
+      let car1 = new Car("MG" , 2022 , 420000 );
+
+      console.log(`car one ${car1.getdetails()}`);
+      car1.run();
+      
+
+      // Needed Output
+
+      // "Car One Name Is MG And Model Is 2022 And Price Is 420000"
+      // "Car Is Running Now"
+    </script>
+  </body>
+</html>

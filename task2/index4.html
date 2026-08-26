@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let re = /https?:\/\/(?:[-\w]+\.)?([-\w]+)\.\w+(?::\.\w+)?\/?.*/i;
+
+      /*
+  https?          => Matches "http" or "https" ('s' is optional using '?')
+  :\/\/           => Matches the literal string "://" ('/' is escaped using '\')
+  
+  (?:[-\w]+\.)?   => Non-capturing group for optional subdomains (e.g., "www.")
+                     - [-\w]+ matches word characters or hyphens
+                     - \. matches a literal dot "."
+                     - ? makes the entire subdomain group optional
+                     
+  ([-\w]+)        => Capturing Group 1: Matches the main domain name (e.g., "elzero")
+                     
+  \.\w+           => Matches the top-level domain / TLD extension (e.g., ".org", ".com")
+                     - \. is a literal dot
+                     - \w+ is one or more word characters
+                     
+  (?::\.\w+)?     => Non-capturing group for optional port or secondary TLD extensions
+                     - ? makes this group optional
+                     
+  \/?             => Matches an optional trailing slash "/" at the end of domain
+  
+  .*              => Matches any remaining path, query parameters, or hash fragment (0 or more characters)
+  
+  i               => Flag: Case-Insensitive (matches uppercase and lowercase letters)
+*/
+    </script>
+  </body>
+</html>
